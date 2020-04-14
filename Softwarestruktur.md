@@ -1,6 +1,4 @@
-Welcome to the KEARA_Projekt wiki!
 
-Softwarestruktur:
 Variablenname: Erster Buchstabe der Variable ist der erste Buchstabe des namens, Großbuchstaben für neue Wörter
 Bsp. int iName
      string sName
